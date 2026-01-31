@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://b07qh6go31c1o"]
+
+[ext_resource type="ArrayMesh" uid="uid://uwmdm8odsfom" path="res://warrior.obj" id="1_oxbeu"]
+
+[node name="Node3D" type="Node3D" unique_id=1099785605]
+
+[node name="Warrior" type="MeshInstance3D" parent="." unique_id=1226322720]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.50975, -21.493591, 12.672607)
+mesh = ExtResource("1_oxbeu")
