@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://ck1pjdvu82ecu"]
+
+[ext_resource type="Texture2D" uid="uid://c0r7bib040lxf" path="res://pixilart-drawing (3).png" id="1_0e48y"]
+[ext_resource type="Script" uid="uid://brkkn2vf7yecl" path="res://character_body_2d.gd" id="2_epypp"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_0hol4"]
+radius = 90.13878
+
+[node name="Node2D" type="Node2D" unique_id=1984914629]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1195835687]
+position = Vector2(564, 78)
+script = ExtResource("2_epypp")
+
+[node name="PixilartDrawing(3)" type="Sprite2D" parent="CharacterBody2D" unique_id=357438591]
+position = Vector2(-1, 0)
+texture = ExtResource("1_0e48y")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=808916177]
+shape = SubResource("CircleShape2D_0hol4")
