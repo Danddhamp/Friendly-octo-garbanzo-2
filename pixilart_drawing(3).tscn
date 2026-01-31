@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://c0r7bib040lxf" path="res://pixilart-drawing (3).png" id="1_ks1dt"]
 [ext_resource type="ArrayMesh" uid="uid://2ym81f0j1bh1" path="res://Air_Gun-Wavefront OBJ.obj" id="1_oxbeu"]
+[ext_resource type="AudioStream" uid="uid://bgr8ek3xvfju8" path="res://night-summer-lounge-473222.mp3" id="3_hkarg"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hkarg"]
 albedo_texture = ExtResource("1_ks1dt")
@@ -18,3 +19,7 @@ mesh = ExtResource("1_oxbeu")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1841049905]
 transform = Transform3D(-0.030294238, 0, 0.99954104, 0, 1, 0, -0.99954104, 0, -0.030294238, 2.0599215, 0, -0.23244643)
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="." unique_id=316118286]
+stream = ExtResource("3_hkarg")
+autoplay = true

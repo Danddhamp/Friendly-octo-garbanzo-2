@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://micgwbpw0qyy"]
+[gd_scene format=3 uid="uid://micgwbpw0qyy"]
 
 [ext_resource type="Script" path="res://addons/grappling_hook_3d/example/player.gd" id="1_5t7oi"]
 [ext_resource type="Script" path="res://addons/grappling_hook_3d/src/hook_controller.gd" id="2_yq2dk"]

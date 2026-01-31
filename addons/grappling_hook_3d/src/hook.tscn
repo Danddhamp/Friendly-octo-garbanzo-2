@@ -1,4 +1,4 @@
-[gd_scene load_steps=6 format=3 uid="uid://dlqm10204rcaq"]
+[gd_scene format=3 uid="uid://dlqm10204rcaq"]
 
 [ext_resource type="Script" path="res://addons/grappling_hook_3d/src/hook_model.gd" id="1_axmsb"]
 
