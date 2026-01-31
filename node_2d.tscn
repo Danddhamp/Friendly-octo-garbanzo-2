@@ -5,6 +5,6 @@
 [node name="Node2D" type="Node2D" unique_id=1984914629]
 
 [node name="PixilartDrawing(3)" type="Sprite2D" parent="." unique_id=357438591]
-position = Vector2(534, 78)
-scale = Vector2(30, 30)
+position = Vector2(555, 321)
+scale = Vector2(6.9399996, 5.5599995)
 texture = ExtResource("1_0e48y")

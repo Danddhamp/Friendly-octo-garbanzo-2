@@ -1,9 +1,20 @@
 [gd_scene format=3 uid="uid://b07qh6go31c1o"]
 
-[ext_resource type="ArrayMesh" uid="uid://uwmdm8odsfom" path="res://warrior.obj" id="1_oxbeu"]
+[ext_resource type="Texture2D" uid="uid://c0r7bib040lxf" path="res://pixilart-drawing (3).png" id="1_ks1dt"]
+[ext_resource type="ArrayMesh" uid="uid://2ym81f0j1bh1" path="res://Air_Gun-Wavefront OBJ.obj" id="1_oxbeu"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hkarg"]
+albedo_texture = ExtResource("1_ks1dt")
 
 [node name="Node3D" type="Node3D" unique_id=1099785605]
 
-[node name="Warrior" type="MeshInstance3D" parent="." unique_id=1226322720]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 19.50975, -21.493591, 12.672607)
+[node name="Camera3D" type="Camera3D" parent="." unique_id=68745701]
+transform = Transform3D(-0.09615851, 0, 0.99536604, 0, 1, 0, -0.99536604, 0, -0.09615851, 0.37714773, 0, 0)
+
+[node name="AirGunWavefrontObj" type="MeshInstance3D" parent="." unique_id=1248706906]
+transform = Transform3D(0.009738725, 0, -0.99995255, 0, 1, 0, 0.99995255, 0, 0.009738725, -0.95625526, 0, 0.6499726)
+material_override = SubResource("StandardMaterial3D_hkarg")
 mesh = ExtResource("1_oxbeu")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1841049905]
+transform = Transform3D(-0.030294238, 0, 0.99954104, 0, 1, 0, -0.99954104, 0, -0.030294238, 2.0599215, 0, -0.23244643)
