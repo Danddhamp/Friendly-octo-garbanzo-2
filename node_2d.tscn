@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ck1pjdvu82ecu"]
+
+[ext_resource type="Texture2D" uid="uid://c0r7bib040lxf" path="res://pixilart-drawing (3).png" id="1_0e48y"]
+
+[node name="Node2D" type="Node2D" unique_id=1984914629]
+
+[node name="PixilartDrawing(3)" type="Sprite2D" parent="." unique_id=357438591]
+position = Vector2(555, 321)
+scale = Vector2(6.9399996, 5.5599995)
+texture = ExtResource("1_0e48y")
